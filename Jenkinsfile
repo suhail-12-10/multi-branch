@@ -3,13 +3,13 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo "Building MAIN branch"
+                echo "Building DEV branch"
             }
         }
-        stage('Deploy to PROD') {
-            when { branch 'main' }
+        stage('Deploy to STAGING') {
+            when { branch 'dev' }
             steps {
-                echo "Deploying to PROD server"
+                echo "Deploying to STAGING server"
             }
         }
     }
